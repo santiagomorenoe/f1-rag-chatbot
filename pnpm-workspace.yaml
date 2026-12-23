@@ -1,3 +1,11 @@
 allowBuilds:
+  esbuild: true
+  puppeteer: true
   sharp: false
   unrs-resolver: false
+permissions:
+  ai:
+    skills: true
+skills:
+  dirs:
+    - .agent/skills

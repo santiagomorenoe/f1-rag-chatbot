@@ -6,10 +6,18 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seed": "tsx scripts/seed.ts"
   },
   "dependencies": {
+    "@datastax/astra-db-ts": "^2.3.0",
+    "@langchain/textsplitters": "^1.0.2",
+    "ai": "^7.1.17",
+    "dotenv": "^18.0.10",
+    "langchain": "^1.6.13",
     "next": "16.5.3",
+    "openai": "^7.80.0",
+    "puppeteer": "^26.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -21,6 +29,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   },
   "packageManager": "pnpm@12.18.0"
